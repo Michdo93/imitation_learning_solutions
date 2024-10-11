@@ -18,7 +18,7 @@ from model import DiffusionModelWithGoal
 
 class ImageSubscriber(Node):
     def __init__(self):
-        super().__init__('exercise2_solution_node')
+        super().__init__('exercise2_node')
 
         # Set the fixed goal position (x, y) in the global frame
         self.goal_position = (-0.4896507856959651, -4.297820368929337)  # Example goal coordinates
