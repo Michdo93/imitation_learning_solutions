@@ -17,7 +17,7 @@ from vit_navigation_model import ViTNavigationModel  # Import the ViT-based mode
 
 class ImageSubscriber(Node):
     def __init__(self):
-        super().__init__('exercise_2')
+        super().__init__('exercise2')
 
         # Camera image subscription
         self.subscription = self.create_subscription(
